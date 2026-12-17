@@ -6,6 +6,8 @@ This is a **personal demonstration**, not an employer system. It contains no pro
 
 ## Try it
 
+[**Launch the live demo →**](https://radmanded.github.io/agentic-ops-lab/) — no setup required.
+
 Open `index.html` directly in your browser, or run:
 
 ```bash
