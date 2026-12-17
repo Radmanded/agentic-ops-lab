@@ -56,4 +56,4 @@ The engine uses explicit state transitions; the interface does not permit execut
 
 Add a model-backed planner with a structured output contract and evaluation harness, MCP tool adapters to mock services, approval tokens, durable workflow persistence, server-side authorization and idempotent execution. Keep the deterministic baseline for regression tests and benchmark model behavior against it.
 
-Built by Ruben Dedman · [Portfolio](https://rubendedman.com) · [GitHub](https://github.com/Radmanded)
+Built by Ruben D · [Portfolio](https://rubendedman.com) · [GitHub](https://github.com/Radmanded)
